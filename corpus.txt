@@ -1,0 +1,4 @@
+Observations from a telescope collect photometric data to track brightness variations of distant stars.
+Spectral lines reveal chemical composition and motion through redshift measurements.
+Space missions rely on orbit determination telemetry and radiation shielding for onboard electronics.
+Data processing removes noise calibrates instruments and validates results through repeated measurements.

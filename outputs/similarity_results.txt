@@ -1,0 +1,35 @@
+
+Query: data
+repeated: 0.6854
+reveal: 0.5202
+stars: 0.4504
+to: 0.4385
+radiation: 0.4195
+
+Query: space
+missions: 0.6349
+through: 0.6325
+motion: 0.5142
+measurements: 0.4576
+telemetry: 0.4198
+
+Query: telescope
+validates: 0.5829
+for: 0.4288
+determination: 0.4280
+rely: 0.3777
+from: 0.3743
+
+Query: radiation
+reveal: 0.4733
+data: 0.4195
+electronics: 0.3943
+for: 0.3081
+on: 0.3061
+
+Query: measurements
+through: 0.7765
+redshift: 0.5814
+from: 0.5794
+stars: 0.5410
+spectral: 0.5092
